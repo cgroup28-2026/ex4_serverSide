@@ -1,0 +1,155 @@
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\bin\Release\net6.0\appsettings.Development.json
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\bin\Release\net6.0\appsettings.json
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\bin\Release\net6.0\SteamServerSideEx2.exe
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\bin\Release\net6.0\SteamServerSideEx2.deps.json
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\bin\Release\net6.0\SteamServerSideEx2.runtimeconfig.json
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\bin\Release\net6.0\SteamServerSideEx2.dll
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\bin\Release\net6.0\SteamServerSideEx2.pdb
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\bin\Release\net6.0\Microsoft.OpenApi.dll
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\bin\Release\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\bin\Release\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\bin\Release\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\obj\Release\net6.0\SteamServerSideEx2.csproj.AssemblyReference.cache
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\obj\Release\net6.0\SteamServerSideEx2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\obj\Release\net6.0\SteamServerSideEx2.AssemblyInfoInputs.cache
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\obj\Release\net6.0\SteamServerSideEx2.AssemblyInfo.cs
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\obj\Release\net6.0\SteamServerSideEx2.csproj.CoreCompileInputs.cache
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\obj\Release\net6.0\SteamServerSideEx2.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\obj\Release\net6.0\SteamServerSideEx2.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\obj\Release\net6.0\staticwebassets.build.json
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\obj\Release\net6.0\staticwebassets.development.json
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\obj\Release\net6.0\staticwebassets\msbuild.SteamServerSideEx2.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\obj\Release\net6.0\staticwebassets\msbuild.build.SteamServerSideEx2.props
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\obj\Release\net6.0\staticwebassets\msbuild.buildMultiTargeting.SteamServerSideEx2.props
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\obj\Release\net6.0\staticwebassets\msbuild.buildTransitive.SteamServerSideEx2.props
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\obj\Release\net6.0\staticwebassets.pack.json
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\obj\Release\net6.0\scopedcss\bundle\SteamServerSideEx2.styles.css
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\obj\Release\net6.0\SteamSer.1BE38F61.Up2Date
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\obj\Release\net6.0\SteamServerSideEx2.dll
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\obj\Release\net6.0\refint\SteamServerSideEx2.dll
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\obj\Release\net6.0\SteamServerSideEx2.pdb
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\obj\Release\net6.0\SteamServerSideEx2.genruntimeconfig.cache
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\obj\Release\net6.0\ref\SteamServerSideEx2.dll
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\bin\Release\net6.0\appsettings.Development.json
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\bin\Release\net6.0\appsettings.json
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\bin\Release\net6.0\SteamServerSideEx2.staticwebassets.endpoints.json
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\bin\Release\net6.0\SteamServerSideEx2.exe
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\bin\Release\net6.0\SteamServerSideEx2.deps.json
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\bin\Release\net6.0\SteamServerSideEx2.runtimeconfig.json
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\bin\Release\net6.0\SteamServerSideEx2.dll
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\bin\Release\net6.0\SteamServerSideEx2.pdb
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\bin\Release\net6.0\Microsoft.OpenApi.dll
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\bin\Release\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\bin\Release\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\bin\Release\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\obj\Release\net6.0\SteamServerSideEx2.csproj.AssemblyReference.cache
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\obj\Release\net6.0\rpswa.dswa.cache.json
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\obj\Release\net6.0\SteamServerSideEx2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\obj\Release\net6.0\SteamServerSideEx2.AssemblyInfoInputs.cache
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\obj\Release\net6.0\SteamServerSideEx2.AssemblyInfo.cs
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\obj\Release\net6.0\SteamServerSideEx2.csproj.CoreCompileInputs.cache
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\obj\Release\net6.0\SteamServerSideEx2.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\obj\Release\net6.0\SteamServerSideEx2.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\obj\Release\net6.0\rjimswa.dswa.cache.json
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\obj\Release\net6.0\rjsmrazor.dswa.cache.json
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\obj\Release\net6.0\rjsmcshtml.dswa.cache.json
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\obj\Release\net6.0\scopedcss\bundle\SteamServerSideEx2.styles.css
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\obj\Release\net6.0\staticwebassets.build.json
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\obj\Release\net6.0\staticwebassets.build.json.cache
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\obj\Release\net6.0\staticwebassets.development.json
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\obj\Release\net6.0\staticwebassets.build.endpoints.json
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\obj\Release\net6.0\swae.build.ex.cache
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\obj\Release\net6.0\staticwebassets.upToDateCheck.txt
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\obj\Release\net6.0\SteamSer.1BE38F61.Up2Date
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\obj\Release\net6.0\SteamServerSideEx2.dll
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\obj\Release\net6.0\refint\SteamServerSideEx2.dll
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\obj\Release\net6.0\SteamServerSideEx2.pdb
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\obj\Release\net6.0\SteamServerSideEx2.genruntimeconfig.cache
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\obj\Release\net6.0\ref\SteamServerSideEx2.dll
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\Mike M2\EX2\Server Side\SteamServerSideEx2\bin\Release\net6.0\BCrypt.Net-Next.dll
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\appsettings.Development.json
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\SteamServerSideEx2.staticwebassets.endpoints.json
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\appsettings.json
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\SteamServerSideEx2.exe
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\SteamServerSideEx2.deps.json
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\SteamServerSideEx2.runtimeconfig.json
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\SteamServerSideEx2.dll
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\SteamServerSideEx2.pdb
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\BCrypt.Net-Next.dll
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\Microsoft.OpenApi.dll
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\System.Data.SqlClient.dll
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\runtimes\win-arm64\native\sni.dll
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\runtimes\win-x64\native\sni.dll
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\runtimes\win-x86\native\sni.dll
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\runtimes\unix\lib\net6.0\System.Data.SqlClient.dll
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\runtimes\win\lib\net6.0\System.Data.SqlClient.dll
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\SteamServerSideEx2.csproj.AssemblyReference.cache
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\rpswa.dswa.cache.json
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\SteamServerSideEx2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\SteamServerSideEx2.AssemblyInfoInputs.cache
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\SteamServerSideEx2.AssemblyInfo.cs
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\SteamServerSideEx2.csproj.CoreCompileInputs.cache
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\SteamServerSideEx2.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\SteamServerSideEx2.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\rjimswa.dswa.cache.json
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\rjsmrazor.dswa.cache.json
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\rjsmcshtml.dswa.cache.json
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\scopedcss\bundle\SteamServerSideEx2.styles.css
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\staticwebassets.build.json
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\staticwebassets.build.json.cache
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\staticwebassets.development.json
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\staticwebassets.build.endpoints.json
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\swae.build.ex.cache
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\staticwebassets.upToDateCheck.txt
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\SteamSer.1BE38F61.Up2Date
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\SteamServerSideEx2.dll
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\refint\SteamServerSideEx2.dll
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\SteamServerSideEx2.pdb
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\SteamServerSideEx2.genruntimeconfig.cache
+C:\Users\ItzhakAv\Desktop\myFiles\Ruppin\Second year\סמסטר ב\צד שרת\code\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\ref\SteamServerSideEx2.dll
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\appsettings.Development.json
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\appsettings.json
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\SteamServerSideEx2.staticwebassets.endpoints.json
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\SteamServerSideEx2.exe
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\SteamServerSideEx2.deps.json
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\SteamServerSideEx2.runtimeconfig.json
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\SteamServerSideEx2.dll
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\SteamServerSideEx2.pdb
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\BCrypt.Net-Next.dll
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\Microsoft.OpenApi.dll
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\System.Data.SqlClient.dll
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\runtimes\win-arm64\native\sni.dll
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\runtimes\win-x64\native\sni.dll
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\runtimes\win-x86\native\sni.dll
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\runtimes\unix\lib\net6.0\System.Data.SqlClient.dll
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\bin\Release\net6.0\runtimes\win\lib\net6.0\System.Data.SqlClient.dll
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\SteamServerSideEx2.csproj.AssemblyReference.cache
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\rpswa.dswa.cache.json
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\SteamServerSideEx2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\SteamServerSideEx2.AssemblyInfoInputs.cache
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\SteamServerSideEx2.AssemblyInfo.cs
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\SteamServerSideEx2.csproj.CoreCompileInputs.cache
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\SteamServerSideEx2.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\SteamServerSideEx2.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\SteamServerSideEx2.sourcelink.json
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\rjimswa.dswa.cache.json
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\rjsmrazor.dswa.cache.json
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\rjsmcshtml.dswa.cache.json
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\scopedcss\bundle\SteamServerSideEx2.styles.css
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\staticwebassets.build.json
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\staticwebassets.build.json.cache
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\staticwebassets.development.json
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\staticwebassets.build.endpoints.json
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\staticwebassets.upToDateCheck.txt
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\SteamSer.1BE38F61.Up2Date
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\SteamServerSideEx2.dll
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\refint\SteamServerSideEx2.dll
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\SteamServerSideEx2.pdb
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\SteamServerSideEx2.genruntimeconfig.cache
+C:\Users\mikec\Desktop\Repo\ex4\M4\EX4\Server Side\SteamServerSideEx4\obj\Release\net6.0\ref\SteamServerSideEx2.dll

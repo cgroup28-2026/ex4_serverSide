@@ -1,0 +1,131 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mikec\\Desktop\\Repo\\ex4\\M4\\EX4\\Server Side\\SteamServerSideEx4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mikec\\Desktop\\Repo\\ServerToPublish\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{817F7CE1-CCCD-4B58-868C-A3077FFCEB0C}|SteamServerSideEx2.csproj|c:\\users\\mikec\\desktop\\repo\\ex4\\m4\\ex4\\server side\\steamserversideex4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{817F7CE1-CCCD-4B58-868C-A3077FFCEB0C}|SteamServerSideEx2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{817F7CE1-CCCD-4B58-868C-A3077FFCEB0C}|SteamServerSideEx2.csproj|c:\\users\\mikec\\desktop\\repo\\ex4\\m4\\ex4\\server side\\steamserversideex4\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{817F7CE1-CCCD-4B58-868C-A3077FFCEB0C}|SteamServerSideEx2.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{817F7CE1-CCCD-4B58-868C-A3077FFCEB0C}|SteamServerSideEx2.csproj|c:\\users\\mikec\\desktop\\repo\\ex4\\m4\\ex4\\server side\\steamserversideex4\\bl\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{817F7CE1-CCCD-4B58-868C-A3077FFCEB0C}|SteamServerSideEx2.csproj|solutionrelative:bl\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{817F7CE1-CCCD-4B58-868C-A3077FFCEB0C}|SteamServerSideEx2.csproj|c:\\users\\mikec\\desktop\\repo\\ex4\\m4\\ex4\\server side\\steamserversideex4\\controllers\\gamescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{817F7CE1-CCCD-4B58-868C-A3077FFCEB0C}|SteamServerSideEx2.csproj|solutionrelative:controllers\\gamescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{817F7CE1-CCCD-4B58-868C-A3077FFCEB0C}|SteamServerSideEx2.csproj|c:\\users\\mikec\\desktop\\repo\\ex4\\m4\\ex4\\server side\\steamserversideex4\\dl\\dbservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{817F7CE1-CCCD-4B58-868C-A3077FFCEB0C}|SteamServerSideEx2.csproj|solutionrelative:dl\\dbservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\promi\\OneDrive\\Desktop\\ServerSide\\HW2\\Server Side\\SteamServerSideEx2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\mikec\\Desktop\\Repo\\ServerToPublish\\appsettings.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\ServerToPublish\\appsettings.json",
+              "ToolTip": "C:\\Users\\mikec\\Desktop\\Repo\\ServerToPublish\\appsettings.json",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\ServerToPublish\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-29T06:43:07.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DBservices.cs",
+              "DocumentMoniker": "C:\\Users\\mikec\\Desktop\\Repo\\ex4\\M4\\EX4\\Server Side\\SteamServerSideEx4\\DL\\DBservices.cs",
+              "RelativeDocumentMoniker": "DL\\DBservices.cs",
+              "ToolTip": "C:\\Users\\mikec\\Desktop\\Repo\\ex4\\M4\\EX4\\Server Side\\SteamServerSideEx4\\DL\\DBservices.cs",
+              "RelativeToolTip": "DL\\DBservices.cs",
+              "ViewState": "AgIAAPoDAAAAAAAAAAAswA4EAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T19:30:12.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\mikec\\Desktop\\Repo\\ex4\\M4\\EX4\\Server Side\\SteamServerSideEx4\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\mikec\\Desktop\\Repo\\ex4\\M4\\EX4\\Server Side\\SteamServerSideEx4\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T19:29:22.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Game.cs",
+              "DocumentMoniker": "C:\\Users\\mikec\\Desktop\\Repo\\ex4\\M4\\EX4\\Server Side\\SteamServerSideEx4\\BL\\Game.cs",
+              "RelativeDocumentMoniker": "BL\\Game.cs",
+              "ToolTip": "C:\\Users\\mikec\\Desktop\\Repo\\ex4\\M4\\EX4\\Server Side\\SteamServerSideEx4\\BL\\Game.cs",
+              "RelativeToolTip": "BL\\Game.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAuwIMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T18:02:53.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GamesController.cs",
+              "DocumentMoniker": "C:\\Users\\mikec\\Desktop\\Repo\\ex4\\M4\\EX4\\Server Side\\SteamServerSideEx4\\Controllers\\GamesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\GamesController.cs",
+              "ToolTip": "C:\\Users\\mikec\\Desktop\\Repo\\ex4\\M4\\EX4\\Server Side\\SteamServerSideEx4\\Controllers\\GamesController.cs",
+              "RelativeToolTip": "Controllers\\GamesController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAiwFYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T18:00:20.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mikec\\Desktop\\Repo\\ex4\\M4\\EX4\\Server Side\\SteamServerSideEx4\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\mikec\\Desktop\\Repo\\ex4\\M4\\EX4\\Server Side\\SteamServerSideEx4\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T17:59:57.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\promi\\OneDrive\\Desktop\\ServerSide\\HW2\\Server Side\\SteamServerSideEx2\\appsettings.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\..\\promi\\OneDrive\\Desktop\\ServerSide\\HW2\\Server Side\\SteamServerSideEx2\\appsettings.json",
+              "ToolTip": "C:\\Users\\promi\\OneDrive\\Desktop\\ServerSide\\HW2\\Server Side\\SteamServerSideEx2\\appsettings.json",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\..\\promi\\OneDrive\\Desktop\\ServerSide\\HW2\\Server Side\\SteamServerSideEx2\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-20T17:58:49.322Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

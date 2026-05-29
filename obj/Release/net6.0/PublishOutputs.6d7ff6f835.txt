@@ -1,0 +1,11 @@
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\obj\Release\net6.0\PubTmp\Out\SteamServerSideEx2.exe
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\obj\Release\net6.0\PubTmp\Out\appsettings.Development.json
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\obj\Release\net6.0\PubTmp\Out\appsettings.json
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\obj\Release\net6.0\PubTmp\Out\SteamServerSideEx2.dll
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\obj\Release\net6.0\PubTmp\Out\SteamServerSideEx2.deps.json
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\obj\Release\net6.0\PubTmp\Out\SteamServerSideEx2.runtimeconfig.json
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\obj\Release\net6.0\PubTmp\Out\SteamServerSideEx2.pdb
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\obj\Release\net6.0\PubTmp\Out\Microsoft.OpenApi.dll
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\obj\Release\net6.0\PubTmp\Out\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\obj\Release\net6.0\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\promi\OneDrive\Desktop\ServerSide\HW2\Server Side\SteamServerSideEx2\obj\Release\net6.0\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerUI.dll

@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\SteamServerSideEx2.props" />
+</Project>
